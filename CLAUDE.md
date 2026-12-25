@@ -48,3 +48,6 @@
 ## Techniques (Owner's rule 4)
 - CSS scroll-driven animation (`animation-timeline: scroll(root)`) moves the hero photo slower than the page; off under reduced motion and on phones.
 - Signal Check: small client-side picker that builds the support message.
+
+## Deploy note (2026-12-25)
+This site is deployed to Vercel by file upload (no Git link: the Vercel GitHub login connection is missing). Pushing to GitHub does NOT update the live site. After a change: rebuild, run the gate, push, then `node scripts/vercel-deploy.mjs digiwaveiptv-net --files --redeploy` from the pipeline folder.
